@@ -1,0 +1,7 @@
+# Configuration de test
+WIDTH = 40
+HEIGHT = 40
+ENTRY = 0,0
+EXIT = 39,39
+OUTPUT_FILE = Maze.txt
+PERFECT = True
